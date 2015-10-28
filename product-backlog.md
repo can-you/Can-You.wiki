@@ -1,6 +1,9 @@
 角色分配：【郭乔炜，黄旭能，王兼信】
-ProductOwner：郭乔炜黄旭能
+
+ProductOwner：郭乔炜  黄旭能
+
 ScrumMaster： 王兼信
+
 Team ：郭乔炜 黄旭能 王兼信
 
 评估总时间 
