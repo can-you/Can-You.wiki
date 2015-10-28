@@ -1,0 +1,77 @@
+Wiki Template
+
+App name：棱不棱
+Team 
+Team members:黄旭能 王兼信 郭乔炜
+Pictures, emails and roles
+Emails:
+黄旭能：857586989@qq.com 
+王兼信：1065502662@qq.com
+郭乔炜：962470530@qq.com
+Roles:
+黄旭能：ProductOwner
+王兼信：ScrumMaster
+郭乔炜：ProductOwner
+Short description of the app
+In good English (not technical)
+Do not use words such as design, textboxes, screens, pages etc
+
+     "Can You", this game is a contest by clicking fingers game speed and reflexes. It is divided into two small game, the first game is through clicks to compete within a specified time the speed of the fingers. The second game is by controlling the protagonist from monster, a reaction rate to see fingers.
+Idea Proposal
+Link
+https://github.com/can-you/Can-You/wiki/Idea-Proposal
+Product Backlog
+Link to the issues labelled by ‘Product Backlog’
+https://github.com/can-you/Can-You/wiki/product-backlog 
+Architecture &Design
+Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
+     
+Content
+Link to the content (questionnaire, pictures, links etc…)
+This may be in GitHub issues and labelled as Content
+We need to have access to all the content in one click!
+Scrums
+Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
+Sprint 1
+Spring 2
+Sprint 3
+…
+Demo & Retrospectives
+Organized in inverse chronological order 
+Demo & Retrospectives 3
+Demo & Retrospectives 2
+Demo & Retrospectives 1
+
+    Demo3，whole assembled into a recruit games, activity 1 to join Animation Animation and folder list function, 2 new activities, mainly on the canvas to write from games.
+    Demo2，In the process, added the countdown function. Implements the click screen for a value within a certain time, to carry on the optimization of the interface, the whole game theme design for clicking the cornucopia (button) off the style of gold coins
+    Demo1，for obtaining the clicks and display screen is an implementation of APP, interface design, implementation to click on the button on the text on the rise.
+Testing
+Link to bug reports organized by sprint
+oSprint 1    https://github.com/can-you/Can-You/wiki/Sprint1Planning1
+oSprint 2    https://github.com/can-you/Can-You/wiki/Sprint1Planning2
+oSprint 3    https://github.com/can-you/Can-You/wiki/Sprint1Planning3
+Reports on testing
+             
+Process description
+Reflection on the process used during the project (to be done at the end of the semester)
+      (1) the racing game life cycle is too short, in order to make the game more resistant to play, we need to add a variety of styles of checkpoints, make it through security checkpoints, to make the game longer life span.
+        (2) the design should give special attention to the game's interface, need combined with artistic aesthetic feeling, good color combination of changes in temperature, the layout of the set position, coordination of feeling better attract more players.
+        (3) page setup jump more fully consider the player point of view, such as attention to write the game tips statement, placing a simple button tips, etc
+Communications
+Description of all the team communication (chats, face-to-face meetings, SMS, social networks…) 
+Our team communicate by face-to-face meetings,QQ,Weixin and social networks.
+Calendar 
+Link
+Tools
+List of tools for the project organized by Project Management, Technical and Communications tools
+List all the tools
+Tools:Eclipse,AVD(android virtual machine).
+
+NB: 
+The organization of the wiki is important
+The English is important
+The form is important. It must be easy for the reader to go through all the material
+Create pages if necessary to make the documentation easier to read
+Please do not use long urls. Use short urls
+The organization of the wiki can be changed but all the components must be available
+The size of the images on the wiki must be adapted
