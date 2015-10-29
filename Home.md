@@ -13,7 +13,7 @@ ProductOwner: 黄旭能 郭乔炜  ScrumMaster：王兼信
 
 # Short description of the app
 
-   "Can You", this game is a contest by clicking fingers game speed and reflexes. It is divided into two small 
+"Can You", this game is a contest by clicking fingers game speed and reflexes. It is divided into two small 
 
 game, the first game is through clicks to compete within a specified time the speed of the fingers. The second 
 
@@ -62,14 +62,14 @@ game is by controlling the protagonist from monster, a reaction rate to see fing
 [scrum planning3](https://github.com/can-you/Can-You/wiki/Sprint1Planning3) 
 
 
-Demo & Retrospectives
-
+##Demo & Retrospectives
+
 Organized in inverse chronological order 
 
 Demo & Retrospectives 3
-
+
 Demo & Retrospectives 2
-
+
 Demo & Retrospectives 1
 
 Demo3，whole assembled into a recruit games, activity 1 to join Animation Animation and folder list function, 
@@ -80,7 +80,7 @@ Demo2，In the process, added the countdown function. Implements the click scree
 
 time, to carry on the optimization of the interface, the whole game theme design for clicking the cornucopia 
 
-(button) off the style of gold coins
+(button) off the style of gold coins.
    
  Demo1，for obtaining the clicks and display screen is an implementation of APP, interface design, implementation 
 
@@ -89,12 +89,19 @@ to click on the button on the text on the rise.
 
 ## Scrum meetings
 [scrum meeting1](https://github.com/can-you/Can-You/wiki/Scrum-meeting1) 
+
 [scrum meeting2](https://github.com/can-you/Can-You/wiki/Scrum-meeting2) 
+
 [scrum meeting3](https://github.com/can-you/Can-You/wiki/Scrum-meeting3) 
+
 [scrum meeting4](https://github.com/can-you/Can-You/wiki/Scrum-meeting4) 
+
 [scrum meeting5](https://github.com/can-you/Can-You/wiki/Scrum-meeting5) 
+
 [scrum meeting6](https://github.com/can-you/Can-You/wiki/Scrum-meeting6) 
+
 [scrum meeting7](https://github.com/can-you/Can-You/wiki/Scrum-meeting7) 
+
 [scrum meeting8](https://github.com/can-you/Can-You/wiki/Scrum-meeting8) 
 
 
