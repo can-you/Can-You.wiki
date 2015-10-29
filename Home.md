@@ -105,6 +105,16 @@ time, to carry on the optimization of the interface, the whole game theme design
 to click on the button on the text on the rise.
 
 
+## Scrum meetings
+[scrum meeting1](https://github.com/can-you/Can-You/wiki/Scrum-meeting1) 
+[scrum meeting2](https://github.com/can-you/Can-You/wiki/Scrum-meeting2) 
+[scrum meeting3](https://github.com/can-you/Can-You/wiki/Scrum-meeting3) 
+[scrum meeting4](https://github.com/can-you/Can-You/wiki/Scrum-meeting4) 
+[scrum meeting5](https://github.com/can-you/Can-You/wiki/Scrum-meeting5) 
+[scrum meeting6](https://github.com/can-you/Can-You/wiki/Scrum-meeting6) 
+[scrum meeting7](https://github.com/can-you/Can-You/wiki/Scrum-meeting7) 
+[scrum meeting8](https://github.com/can-you/Can-You/wiki/Scrum-meeting8) 
+
 
 ## Tasks
 
