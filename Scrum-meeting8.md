@@ -2,7 +2,7 @@
 
 1 - What did I accomplished since the last Scrum?
 
-王兼信：按钮动画的实现
+王兼信：APP后期界面优化
 
 黄旭能：完成背景音乐的添加。
 
@@ -10,7 +10,7 @@
 
 2 - What will I do until the next Scrum?
 
-王兼信：
+王兼信：继续优化游戏界面的功能
 
 黄旭能：游戏二各方面的完善。
 
@@ -18,7 +18,7 @@
 
 3 - What obstacles are impeding my progress?
 
-王兼信：
+王兼信：canvas动画surfaceview布局与xml布局无法放置在同一个Activity
 
 黄旭能：游戏过程中游戏背景音乐音量无法调节。
 
