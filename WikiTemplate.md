@@ -25,6 +25,9 @@ Product Backlog
 https://github.com/can-you/Can-You/wiki/product-backlog 
 Architecture &Design
 Links to all the architecture and design artifacts. Initial design and iterations on the designs should be present
+
+Game1：Use ‘xml’ and ‘Activity’ basic framework.Through click event to judge the current game state for the game to start or over.
+Game2：Use ‘Surfaceview’ framework. Through the Switch (state) to judge the current state game for the game to begin, or game, or game over. Add a thread, every run, refresh once the draw () to draw the current view, refresh a logic () changed monster current location and animation frames. Through the canvas of the implement interface jump, refresh the current state of the protagonist and the monster. When a collision occurs in character and monsters, the game ends, can choose to try again or press return key to return to the interface of the game.
      
 Content
 Link to the content (questionnaire, pictures, links etc…)
@@ -32,9 +35,9 @@ Content
 We need to have access to all the content in one click!
 Scrums
 Organized in inverse chronological order with the names of the developer who submitted the scrum and the date it was submitted
-Sprint 1
-Spring 2
-Sprint 3
+Sprint 1  https://github.com/can-you/Can-You/wiki/Sprint1Planning1
+Spring 2   https://github.com/can-you/Can-You/wiki/Sprint1Planning2
+Sprint 3   https://github.com/can-you/Can-You/wiki/Sprint1Planning3
 …
 Demo & Retrospectives
 Organized in inverse chronological order 
@@ -47,9 +50,9 @@ Demo & Retrospectives
     Demo1，for obtaining the clicks and display screen is an implementation of APP, interface design, implementation to click on the button on the text on the rise.
 Testing
 Link to bug reports organized by sprint
-oSprint 1    https://github.com/can-you/Can-You/wiki/Sprint1Planning1
-oSprint 2    https://github.com/can-you/Can-You/wiki/Sprint1Planning2
-oSprint 3    https://github.com/can-you/Can-You/wiki/Sprint1Planning3
+oSprint 1    https://github.com/can-you/Can-You/wiki/SprintPlanning1Test
+oSprint 2    https://github.com/can-you/Can-You/wiki/SprintPlanning2Test
+ Sprint 3    https://github.com/can-you/Can-You/wiki/SprintPlanning3Test
 Reports on testing
              
 Process description
