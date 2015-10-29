@@ -42,4 +42,4 @@ gameoverfront.java-------------游戏二结束时的进场动画效果。
 
 gameover.java------------------游戏二结束界面
 
-
+[架构图](http://pan.baidu.com/s/1hqpV9Xy)
