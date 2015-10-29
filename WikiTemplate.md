@@ -54,6 +54,15 @@ oSprint 1    https://github.com/can-you/Can-You/wiki/SprintPlanning1Test
 oSprint 2    https://github.com/can-you/Can-You/wiki/SprintPlanning2Test
  Sprint 3    https://github.com/can-you/Can-You/wiki/SprintPlanning3Test
 Reports on testing
+
+ Game1：
+(1)Because the activity jumping is so slowly that the background music can not 			adjust completely.
+(2)Because using the basic component of android,the UI of the game is not friendly enough and there is a bug on the ImageButton that if you touch where is not in the place of button,it will response as you touch it.
+Game2：
+（1）the difficulty of simple and difficult to control has deviation.		    （2）Because the game protagonist is too big, can play less.
+             （3）The game process, the background music cannot adjust.
+                    （4）Collision function processes improper, cause the player 			haven't met just died.
+
              
 Process description
 Reflection on the process used during the project (to be done at the end of the semester)
