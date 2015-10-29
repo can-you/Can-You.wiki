@@ -28,9 +28,10 @@ game is by controlling the protagonist from monster, a reaction rate to see fing
 
 
 ## software development inflection
-[software development inflecton]( ) 
+[software development inflecton](https://github.com/can-you/Can-You/wiki/Software-development-reflection) 
 
-
+##requirement validation
+[requirement validation]()
 
 ##Architecture &Design
 
