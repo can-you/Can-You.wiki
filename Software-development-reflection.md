@@ -1,20 +1,9 @@
                       Software development reflection
 
-   Start the first week, the team 3 personal learning about android game development respectively. Teammate Guo 
-
-Qiaohui completed the first interface jump and play a button to create. The second week of the first around, still
-
- learning android game development knowledge. Guo Qiaohui finished one game most of the functions, including 
-
-button to monitor and the countdown. Fifth week, Huang Xu can start game 2 of the code writing, basic function and
-
- the realization of the complete animation, the players continue to learn android knowledge and gradually improve
-
+Start the first week, the team 3 personal learning about android game development respectively. Teammate Guo Qiaohui completed the first interface jump and play a button to create. The second week of the first around, still
+learning android game development knowledge. Guo Qiaohui finished one game most of the functions, including button to monitor and the countdown. Fifth week, Huang Xu can start game 2 of the code writing, basic function and the realization of the complete animation, the players continue to learn android knowledge and gradually improve
  the game, the king and finish the game and Guo Qiaohui a embedded images, function of the animation to further 
-
-improve. The sixth week, second Huang Xu can finish the game background music and game data file storage, Guo 
-
-Qiaohui finish a game 
+improve. The sixth week, second Huang Xu can finish the game background music and game data file storage, Guo Qiaohui finish a game 
 
 从第一周开始，团队3个人分别学习有关安卓游戏开发的知识。队友郭乔炜首先完成了界面的跳转和游戏一的按钮创建。第二周到第四周，依旧
 学习安卓游戏开发知识。郭乔炜完成了游戏一的大部分功能，包括按钮监听和倒计时。第五周，黄旭能开始游戏二的代码的编写，基本功能完
