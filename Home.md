@@ -9,7 +9,7 @@
 王兼信
 郭乔炜
 
-ProductOwner: 黄旭能 郭乔炜  ScrumMaster：王兼信  Team members：黄旭能 王兼信 郭乔炜
+ProductOwner: 黄旭能 郭乔炜  ScrumMaster：王兼信 
 
 # Short description of the app
 
@@ -90,7 +90,7 @@ Demo & Retrospectives 2
 
 Demo & Retrospectives 1
 
-    Demo3，whole assembled into a recruit games, activity 1 to join Animation Animation and folder list function, 
+Demo3，whole assembled into a recruit games, activity 1 to join Animation Animation and folder list function, 
 
 2 new activities, mainly on the canvas to write from games.
     
@@ -158,17 +158,17 @@ Game2：
 
 Reflection on the process used during the project (to be done at the end of the semester)
 
-      (1) the racing game life cycle is too short, in order to make the game more resistant to play, we need to
+(1) the racing game life cycle is too short, in order to make the game more resistant to play, we need to
  
 add a variety of styles of checkpoints, make it through security checkpoints, to make the game longer life span.
 
-        (2) the design should give special attention to the game's interface, need combined with artistic 
+(2) the design should give special attention to the game's interface, need combined with artistic 
 
 aesthetic feeling, good color combination of changes in temperature, the layout of the set position, coordination
 
  of feeling better attract more players.
 
-        (3) page setup jump more fully consider the player point of view, such as attention to write the game 
+(3) page setup jump more fully consider the player point of view, such as attention to write the game 
 
 tips statement, placing a simple button tips, etc
 
@@ -185,11 +185,6 @@ Our team communicate by face-to-face meetings,QQ,Weixin and social networks.
 
 
 • Link
-
-
-##Calendar 
-
-Link
 
 ##Tools
 
