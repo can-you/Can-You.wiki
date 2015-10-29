@@ -2,7 +2,7 @@
 
 1 - What did I accomplished since the last Scrum?
 
-王兼信：
+王兼信：按钮动画的实现
 
 黄旭能：完成背景音乐的添加。
 
