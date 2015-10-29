@@ -2,7 +2,7 @@
 
 1 - What did I accomplished since the last Scrum?
 
-王兼信：初步了解安卓动画Animation四种类型
+王兼信：按钮与动画结合，实现掉金币
 
 黄旭能：完成游戏数据文件的存储。
 
