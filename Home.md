@@ -122,8 +122,8 @@ to click on the button on the text on the rise.
  Plan for work minimum 计划工作时间
 
 
-Testing
-
+##Testing
+
 Link to bug reports organized by sprint
 
 oSprint 1    https://github.com/can-you/Can-You/wiki/SprintPlanning1Test
@@ -131,8 +131,8 @@ oSprint 1    https://github.com/can-you/Can-You/wiki/SprintPlanning1Test
 oSprint 2    https://github.com/can-you/Can-You/wiki/SprintPlanning2Test
 
 oSprint 3    https://github.com/can-you/Can-You/wiki/SprintPlanning3Test
-
-Reports on testing
+
+##Reports on testing
 
  Game1：
 
