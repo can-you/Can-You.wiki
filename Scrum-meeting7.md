@@ -10,7 +10,7 @@
 
 2 - What will I do until the next Scrum?
 
-王兼信：
+王兼信：用canvas添加提示动画
 
 黄旭能：添加游戏背景音乐。
 
@@ -18,7 +18,7 @@
 
 3 - What obstacles are impeding my progress?
 
-王兼信：
+王兼信：无
 
 黄旭能：无。
 
