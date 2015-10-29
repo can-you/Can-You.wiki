@@ -175,7 +175,7 @@ tips statement, placing a simple button tips, etc
 
 Description of all the team communication (chats, face-to-face meetings, SMS, social networks…) 
 
-Our team communicate by face-to-face meetings,QQ,Weixin and social networks.
+Our team communicate by face-to-face meetings,QQ,Wechat and social networks.
 
 
 
