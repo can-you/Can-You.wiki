@@ -34,7 +34,7 @@ game is by controlling the protagonist from monster, a reaction rate to see fing
 
 ##架构文档
 
-[jiagou file](  )
+[jiagou file]( https://github.com/can-you/Can-You/wiki/Architecture-&Design )
 
 
 
